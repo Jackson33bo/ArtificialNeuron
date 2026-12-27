@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "artificial-neuron"
+version = "0.1.0"
+description = "Experimental artificial neuron with recurrent in-RAM memory"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["artificial_neuron"]
