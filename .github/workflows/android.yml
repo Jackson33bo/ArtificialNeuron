@@ -50,6 +50,8 @@ jobs:
           mkdir dist
           cp "$apk" dist/ArtificialNeuron-debug.apk
           (cd dist && sha256sum ArtificialNeuron-debug.apk | tee ArtificialNeuron-debug.apk.sha256)
+          echo "::notice::APK $(stat -c %s dist/ArtificialNeuron-debug.apk) bytes, SHA-256 $(cut -d' ' -f1 dist/*.sha256)"
+          echo "::notice::Permissions: $(grep -o "name='[^']*'" permissions.txt | cut -d"'" -f2 | tr '\n' ' ')"
       - uses: actions/upload-artifact@v4
         with:
           name: ArtificialNeuron-apk

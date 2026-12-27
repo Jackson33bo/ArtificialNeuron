@@ -21,4 +21,5 @@ adb shell am start -W -n io.github.jackson33bo.artificialneuron/.MainActivity
 sleep 8
 adb shell pidof io.github.jackson33bo.artificialneuron
 adb exec-out screencap -p > report/screenshot.png
+echo "::notice::Android $(tr -d '\r' < report/android-version.txt), ABIs $(tr -d '\r' < report/abis.txt), networking disabled, instrumentation: $(grep -E '^OK' report/instrumentation.txt | tr -d '\r')"
 adb logcat -d -s python.stdout python.stderr AndroidRuntime > report/logcat.txt

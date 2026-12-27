@@ -116,6 +116,10 @@ python -m unittest -v
 
 The tests also run under `pytest` if you have it. They cover initialization, input processing, memory retention and updates, reset, weight adjustment (including a numerical gradient check), learning improvement and determinism.
 
+## Android App
+
+An Android app (Kotlin + Chaquopy) runs this same Python engine offline. See [docs/ANDROID.md](docs/ANDROID.md) (in Spanish) for download, installation on Bliss OS and the compatibility report. It has been tested on x86_64 Android emulators, **not yet on Bliss OS itself**.
+
 ## Limitations
 
 **Memory model**
