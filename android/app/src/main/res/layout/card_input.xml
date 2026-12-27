@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Card">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            style="@style/Title"
+            android:text="Entrada" />
+        <TextView
+            style="@style/Line"
+            android:text="Solo números, separados por comas o espacios." />
+        <EditText
+            style="@style/Line"
+            android:id="@+id/input"
+            android:hint="Ej.: 1, 0"
+            android:text="1, 0"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:imeOptions="actionDone" />
+        <com.google.android.material.button.MaterialButton
+            style="@style/Line"
+            android:id="@+id/process"
+            android:text="Procesar" />
+        <com.google.android.material.button.MaterialButton
+            style="@style/Line"
+            android:id="@+id/resetMemory"
+            android:text="Reiniciar memoria" />
+        <com.google.android.material.button.MaterialButton
+            style="@style/Line"
+            android:id="@+id/resetAll"
+            android:text="Reiniciar todo" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

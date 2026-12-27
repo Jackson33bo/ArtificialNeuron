@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Card">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            style="@style/Title"
+            android:text="Entrenamiento" />
+        <TextView
+            style="@style/Line"
+            android:text="Un ejemplo por línea: entradas -&gt; objetivo (0 a 1)." />
+        <EditText
+            style="@style/Line"
+            android:id="@+id/examples"
+            android:hint="0, 1 -&gt; 1"
+            android:text="0, 0 -&gt; 0\n0, 1 -&gt; 1\n1, 0 -&gt; 1\n1, 1 -&gt; 1"
+            android:importantForAutofill="no"
+            android:inputType="textMultiLine"
+            android:typeface="monospace" />
+        <TextView
+            style="@style/Line"
+            android:text="Épocas" />
+        <EditText
+            style="@style/Line"
+            android:id="@+id/epochs"
+            android:hint="Épocas"
+            android:text="500"
+            android:importantForAutofill="no"
+            android:inputType="number" />
+        <com.google.android.material.checkbox.MaterialCheckBox
+            style="@style/Line"
+            android:id="@+id/sequence"
+            android:text="Los ejemplos forman una secuencia (conserva la memoria entre líneas)" />
+        <com.google.android.material.button.MaterialButton
+            style="@style/Line"
+            android:id="@+id/train"
+            android:text="Entrenar" />
+        <TextView
+            style="@style/Line"
+            android:id="@+id/trainResult"
+            android:textIsSelectable="true" />
+        <io.github.jackson33bo.artificialneuron.CurveView
+            style="@style/Line"
+            android:id="@+id/curve" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
